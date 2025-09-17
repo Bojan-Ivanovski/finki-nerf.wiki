@@ -157,8 +157,8 @@ python main.py predict [OPTIONS]
 
 #### 1. Generate Novel View
 ```bash
-# Use predefined camera positions
-python main.py predict
+# Use predefined camera positions (NOT RECOMENDED, TOO RANDOM RESULTS)
+python main.py predict 
 
 # Use specific object's camera positions
 python main.py predict --create-boilerplate-from-object lego
