@@ -101,4 +101,4 @@ This implementation is based on the paper:
 
 ---
 
-**Next Steps**: Start with the [Installation & Setup Guide](Installation-Setup.md) to get your environment ready for FINKI-NeRF.
+**Next Steps**: Start with the [Installation & Setup Guide](https://github.com/Bojan-Ivanovski/finki-nerf/wiki/Installation-&-Setup-Guide) to get your environment ready for FINKI-NeRF.
